@@ -27,6 +27,7 @@
 4. [Stack Tecnológico](#stack-tecnológico)
 5. [Módulos y Decisiones de Ingeniería](#módulos-y-decisiones-de-ingeniería)
 6. [Calidad, Testing y Operación](#calidad-testing-y-operación)
+7. [Equipo de Desarrollo](#equipo-de-desarrollo)
 
 ---
 
@@ -166,3 +167,13 @@ flowchart LR
 * **Esquema gobernado por migraciones:** Prohibición explícita de generación automática de tablas en producción (`ddl-auto=validate`); toda evolución del modelo relacional pasa por scripts SQL versionados en Flyway (`V1` a `V8`).
 * **Pruebas sobre motor real:** Además de pruebas unitarias rápidas en memoria, el backend valida consultas nativas, bloqueos e integridad sobre contenedores efímeros de **MySQL 8.0 con Testcontainers**, mientras que los flujos críticos de interfaz se verifican de punta a punta con **Playwright**.
 * **Resguardo de datos:** Scripts automatizados en Shell y PowerShell para ejecución programada de backups consistentes y restauración verificada del contenedor MySQL.
+
+---
+
+## Equipo de Desarrollo
+
+Sistema diseñado, desarrollado y puesto en producción de forma conjunta por:
+
+* **Bruno Olaiz** ([@Olaiz9](https://github.com/Olaiz9))
+* **Lucas Vicino**
+* **Augusto Rojas**
