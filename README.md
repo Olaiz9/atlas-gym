@@ -22,10 +22,11 @@
 
 ## Tabla de Contenidos
 1. [Descripción General](#descripción-general)
-2. [Arquitectura del Sistema](#arquitectura-del-sistema)
-3. [Stack Tecnológico](#stack-tecnológico)
-4. [Módulos y Decisiones de Ingeniería](#módulos-y-decisiones-de-ingeniería)
-5. [Calidad, Testing y Operación](#calidad-testing-y-operación)
+2. [Vistas del Sistema](#vistas-del-sistema)
+3. [Arquitectura del Sistema](#arquitectura-del-sistema)
+4. [Stack Tecnológico](#stack-tecnológico)
+5. [Módulos y Decisiones de Ingeniería](#módulos-y-decisiones-de-ingeniería)
+6. [Calidad, Testing y Operación](#calidad-testing-y-operación)
 
 ---
 
@@ -36,7 +37,56 @@
 El sistema articula tres entornos sincronizados sobre una misma API transaccional:
 * **Panel Administrativo:** Gestión de padrón de socios, cobros, señas, arqueo de caja diario, configuración de planes, avisos y monitoreo en vivo de ingresos.
 * **Tótem de Recepción (Check-In):** Interfaz de autogestión por DNI diseñada para operar de forma continua incluso durante microcortes o caídas temporales de internet.
-* **Portal del Alumno (Mobile-First):** Consulta de estado de cuota, datos de transferencia, avisos del gimnasio, rutinas asignadas, registro de series por sesión y videoteca de técnica de ejercicios.
+* **Portal del Alumno (Mobile-First / PWA):** Consulta de estado de cuota, datos de transferencia, avisos del gimnasio, rutinas asignadas, registro de series por sesión y videoteca de técnica de ejercicios.
+
+---
+
+## Vistas del Sistema
+
+*Nota: Todas las capturas corresponden a un entorno de demostración con datos ficticios.*
+
+### 1. Panel Administrativo (Escritorio)
+
+<p align="center">
+  <img src="assets/01-dashboard-inicio.png" alt="Dashboard Principal - Hoy en Atlas" width="96%"/>
+  <br/>
+  <sub><b>Resumen operativo diario:</b> indicadores en tiempo real, estado de sala, cobranzas del día y recordatorios directos por WhatsApp.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/02-padron-alumnos.png" alt="Gestión de Padrón de Alumnos" width="48%"/>
+  <img src="assets/03-finanzas-y-caja.png" alt="Finanzas, Movimientos y Arqueo de Caja" width="48%"/>
+  <br/>
+  <sub><b>Izquierda:</b> Padrón de socios con filtros por estado de cuota e importación/exportación CSV. <b>Derecha:</b> Caja diaria y arqueo desglosado por medio de pago.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/04-sala-y-asistencias.png" alt="Monitoreo de Sala y Concurrencia" width="96%"/>
+  <br/>
+  <sub><b>Control de sala en vivo:</b> seguimiento de socios entrenando, alertas de límite semanal por plan y distribución de concurrencia por franja horaria.</sub>
+</p>
+
+---
+
+### 2. Terminal Kiosco / Tótem de Recepción
+
+<p align="center">
+  <img src="assets/05-totem-ingreso.png" alt="Tótem de Autogestión de Asistencias" width="90%"/>
+  <br/>
+  <sub><b>Tótem de ingreso por DNI:</b> interfaz táctil y por teclado físico con soporte offline-first, sincronización idempotente y monitoreo de estado de vinculación.</sub>
+</p>
+
+---
+
+### 3. Experiencia Mobile-First / Portal del Alumno (PWA)
+
+<p align="center">
+  <img src="assets/06-mobile-login-pwa.jpg" alt="Acceso Mobile e Instalación PWA" width="31%"/>
+  <img src="assets/07-mobile-portal-alumno.jpg" alt="Inicio del Portal del Alumno" width="31%"/>
+  <img src="assets/08-mobile-rutina-series.jpg" alt="Ejecución de Rutina y Registro de Series" width="31%"/>
+  <br/>
+  <sub><b>Portal del socio en dispositivos móviles:</b> acceso instalable como PWA, seguimiento semanal de asistencias y estado de cuota, y ejecución guiada de rutina con registro de cargas/series y temporizador de descanso.</sub>
+</p>
 
 ---
 
